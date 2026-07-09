@@ -1,0 +1,16 @@
+.logo_box{
+  display: flex;
+  font-weight: 500;
+  gap: 8px;
+  font-size: 1rem;
+  align-items: end;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+.logo_box i{
+  font-weight: 600;
+  font-size: 1.75rem;
+}
+.logo_box:hover{
+  transform: scale(1.05);
+}
