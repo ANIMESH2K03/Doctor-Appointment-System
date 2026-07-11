@@ -3,7 +3,7 @@ import ButtonBeta from "../../../ui/buttons/buttonBeta/ButtonBeta";
 
 import "./NavLast.css"
 
-function NavLastOne(props){
+function NavLast(props){
   let lastButton = (props.isLogin == true)?
   <>
     <span>LogOut</span>
@@ -23,4 +23,4 @@ function NavLastOne(props){
   );
 }
 
-export default NavLastOne;
+export default NavLast;
