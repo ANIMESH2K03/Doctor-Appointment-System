@@ -2,10 +2,6 @@
 client/node_modules/
 server/node_modules/
 
-# Build folders
-client/dist/
-server/dist/
-
 # Environment variables
 .env
 client/.env
