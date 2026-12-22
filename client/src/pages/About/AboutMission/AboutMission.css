@@ -18,6 +18,22 @@
     height: 420px;
     width: 100%;
     border-radius: 24px;
+
+    background-color: #d1e2ee;
+    /* border: 2px dashed #9cbcd4; */
+    color: #557a95;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    border-radius: 12px;
+    text-align: center;
+    overflow: hidden;
+}
+.about-main-img > img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
 }
 
 .badge-bottom-right {

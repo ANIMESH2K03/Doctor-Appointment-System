@@ -6,8 +6,19 @@
     padding: 20px 8%;
     background-color: transparent;
 }
+.current-navigation-link{
+    color: #1a365d;
 
-.nav-links a {
+    /* text-decoration: none; */
+    font-weight: 500;
+
+    /* margin: 0 15px; */
+    padding: 5px 15px;
+    text-decoration: none;
+    border-bottom: 2px solid #1a365d;
+    backdrop-filter: blur(10px);
+}
+.nav-links-anchor{
     text-decoration: none;
     color: #555;
     margin: 0 15px;
@@ -35,4 +46,10 @@
         justify-content: center;
         gap: 10px;
     }
+}
+.navbar_greeting {
+    font-weight: 600;
+    color: #0f172a;
+    margin-right: 8px;
+    white-space: nowrap;
 }

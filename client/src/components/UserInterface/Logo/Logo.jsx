@@ -6,7 +6,7 @@ function Logo(){
       <span className="icon-placeholder">
         <i className="ri-heart-pulse-fill"></i>
       </span>
-      <strong>Nuvica</strong>
+      <strong>Precure</strong>
     </div>
   );
 

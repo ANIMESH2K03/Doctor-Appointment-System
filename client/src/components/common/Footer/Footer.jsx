@@ -10,7 +10,7 @@ function Footer(){
         <div className="footer-col brand-col">
             
             <div className="footer-logo">
-                <span className="footer-icon-placeholder"><i className="ri-heart-pulse-fill"></i></span> <strong>Nuvica</strong>
+                <span className="footer-icon-placeholder"><i className="ri-heart-pulse-fill"></i></span> <strong>Precure</strong>
             </div>
             <p className="brand-desc">Top-tier medical care and advanced diagnostics driven by tech and professional expertise.</p>
             <div className="footer-socials">
@@ -25,9 +25,9 @@ function Footer(){
             <h3>Quick Links</h3>
             <ul>
                 <li><Link to="/about">About</Link></li>
-                <li><Link to="/about">About</Link></li>
-                <li><Link to="/about">About</Link></li>
-                <li><Link to="/about">About</Link></li>
+                <li><Link to="/departments">Departments</Link></li>
+                <li><Link to="/doctors">Doctors</Link></li>
+                <li><Link to="/contact">Contact</Link></li>
             </ul>
         </div>
 
@@ -54,7 +54,7 @@ function Footer(){
     <hr className="footer-divider"/>
 
     <div className="footer-bottom">
-        <p>&copy; 2026 Nuvica. All rights reserved.</p>
+        <p>&copy; 2026 precure. All rights reserved.</p>
         <div className="footer-legal">
             <a href="#">Terms & Conditions</a>
             <a href="#">Privacy Policy</a>

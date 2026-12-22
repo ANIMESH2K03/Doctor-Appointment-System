@@ -1,11 +1,15 @@
 import './PrimaryButton.css'
 
-function PrimaryButton(props) {
-  
+function PrimaryButton({ children, onClick, type = "button", disabled = false, className = "" }) {
+
   return (
-    <button className="btn-primary">
-      {props.children}
-      {/* Contact Us <span className="icon-placeholder">X</span> */}
+    <button
+      type={type}
+      className={`btn-primary ${className}`.trim()}
+      onClick={onClick}
+      disabled={disabled}
+    >
+      {children}
     </button>
   );
 }

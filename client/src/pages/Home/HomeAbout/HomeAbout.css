@@ -16,7 +16,7 @@
     width: 100%;
 
     background-color: #d1e2ee;
-    border: 2px dashed #9cbcd4;
+    /* border: 2px dashed #9cbcd4; */
     color: #557a95;
     display: flex;
     align-items: center;
@@ -24,7 +24,13 @@
     font-weight: 600;
     border-radius: 12px;
     text-align: center;
-    padding: 10px;
+    overflow: hidden;
+}
+
+.main-hospital-img > img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
 }
 
 .floating-info {
@@ -32,6 +38,8 @@
     position: absolute;
     /* bottom: 20px; */
     right: 8%;
+    color: #1a365d;
+
     background: #ffffff6b;
     backdrop-filter: blur(5px);
     padding: 20px;
@@ -44,14 +52,15 @@
     align-items: center;
 }
 
-.badge-blue {
+/* .badge-blue {
     background: #e0f2fe;
     color: #0369a1;
+
     padding: 4px 10px;
     border-radius: 10px;
     font-size: 12px;
     font-weight: bold;
-}
+} */
 
 .about-content {
     flex: 1;
@@ -84,6 +93,9 @@
     align-items: center;
     gap: 30px;
 }
+ .about-cta-link {
+    text-decoration: none;
+ }
 
 .phone-contact {
     display: flex;

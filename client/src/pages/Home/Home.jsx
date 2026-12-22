@@ -6,8 +6,6 @@ import HomeDoctors from "./HomeDoctors/HomeDoctors";
 import HomeDepartment from "./HomeDepartment/HomeDepartment";
 import Footer from "../../components/common/Footer/Footer";
 
-
-import Navbar from "@/components/common/nav/Navbar";
 import "./Home.css"
 
 function Home(){
@@ -16,7 +14,7 @@ function Home(){
     <div className="Home_page">
       {/* <Navbar/> */}
 
-      <Navigation isLogin={false}/>
+      <Navigation isHome={true}/>
       <HeroHome/>
       <HomeAbout/>
       <HomeStatusBar/>

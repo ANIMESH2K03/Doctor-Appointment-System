@@ -36,7 +36,9 @@
     margin-bottom: 30px;
     line-height: 1.6;
 }
-
+.hero-content-link-button{
+    text-decoration: none;
+}
 .hero-images {
     display: flex;
     gap: 20px;
@@ -54,16 +56,20 @@
     height: 100%;
     border-radius: 150px 150px 20px 20px;
 
-    border: 2px dashed #9cbcd4;
+    /* border: 2px dashed #9cbcd4; */
     color: #557a95;
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: 600;
     text-align: center;
-    padding: 10px;
+    overflow: hidden;
 }
-
+.home-img-placeholder > img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
 .image-box-lungs {
     width: 240px;
     height: 320px;
@@ -76,14 +82,20 @@
 
     background-color: #d1e2ee;
     border: 2px dashed #9cbcd4;
-    color: #557a95;
+    color: #1a365d;
+
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: 600;
     border-radius: 12px;
     text-align: center;
-    padding: 10px;
+    overflow: hidden;
+}
+.home-img-lungs-art > img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
 }
 
 @media (max-width: 992px) {
